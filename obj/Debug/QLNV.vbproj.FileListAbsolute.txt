@@ -1,0 +1,32 @@
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.vbproj.AssemblyReference.cache
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.frm.resources
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.Resources.resources
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.vbproj.GenerateResource.cache
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.vbproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\QLNV\bin\Debug\QLNV.exe.config
+C:\Users\ADMIN\Desktop\QLNV\bin\Debug\QLNV.exe
+C:\Users\ADMIN\Desktop\QLNV\bin\Debug\QLNV.pdb
+C:\Users\ADMIN\Desktop\QLNV\bin\Debug\QLNV.xml
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.exe
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.xml
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.pdb
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.exe.config
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.frmttnv.resources
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.frmpb.resources
+C:\Users\ADMIN\Desktop\QLNV\obj\Debug\QLNV.frmcv.resources
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\bin\Debug\QLNV.exe.config
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\bin\Debug\QLNV.exe
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\bin\Debug\QLNV.pdb
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\bin\Debug\QLNV.xml
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.vbproj.AssemblyReference.cache
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.exe.config
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.frm.resources
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.frmcv.resources
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.frmpb.resources
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.frmttnv.resources
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.Resources.resources
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.vbproj.GenerateResource.cache
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.vbproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.exe
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.xml
+C:\Users\ADMIN\Desktop\QLNV - Copy (2)\obj\Debug\QLNV.pdb
